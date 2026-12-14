@@ -1,2 +1,2 @@
-# ilustratop-links
-Site do IlustraTop
+# links
+Site
