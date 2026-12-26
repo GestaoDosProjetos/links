@@ -4,16 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Júlio · IlustraTop | Ofertas e links</title>
-<meta name="description" content="Ofertas dos produtos das listas do IlustraTop no WhatsApp e no Telegram. Eu aviso quando o preço cair.">
+<meta name="description" content="Ofertas dos produtos das minhas listas, escolhidas uma por uma, no WhatsApp e no Telegram.">
 <meta name="theme-color" content="#0f0820">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ilustratop.com.br/links/">
 <meta property="og:title" content="Júlio · IlustraTop | Ofertas e links">
-<meta property="og:description" content="Ofertas dos produtos das minhas listas. Eu aviso quando o preço cair.">
+<meta property="og:description" content="Ofertas dos produtos das minhas listas, escolhidas uma por uma, no WhatsApp e no Telegram.">
 <meta property="og:image" content="https://ilustratop.com.br/assets/og.jpg">
 <link rel="canonical" href="https://ilustratop.com.br/links/">
 <link rel="icon" href="/favicon.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,800;0,900;1,900&display=swap" rel="stylesheet">
 <style>
   :root {
     --fundo: #0f0820;
@@ -46,34 +49,7 @@
     position: relative;
   }
 
-  /* Capa: o estúdio do Júlio */
-  .capa {
-    position: relative; height: 190px; margin: 0 -16px;
-    background: url("/assets/estudio.jpg") center 30% / cover no-repeat;
-  }
-  .capa::after {
-    content: ""; position: absolute; inset: 0 0 -2px 0;
-    background:
-      linear-gradient(180deg, rgba(15, 8, 32, 0.15) 0%, rgba(15, 8, 32, 0.6) 55%, var(--fundo) 92%, var(--fundo) 100%),
-      radial-gradient(120% 80% at 50% 0%, transparent 40%, rgba(15, 8, 32, 0.5) 100%);
-  }
-  .brilho {
-    position: absolute; left: 0; right: 0; top: 120px; height: 420px; margin: 0 auto; width: 100%; max-width: 420px;
-    background: radial-gradient(closest-side, rgba(139, 61, 255, 0.35), transparent);
-    pointer-events: none; z-index: 0;
-  }
-
-  .perfil { position: relative; z-index: 1; text-align: center; margin-top: -64px; }
-  .avatar {
-    width: 112px; height: 112px; border-radius: 50%; padding: 4px;
-    background: linear-gradient(135deg, var(--roxo2), var(--rosa));
-    box-shadow: 0 10px 40px rgba(178, 59, 255, 0.55);
-    display: inline-block;
-  }
-  .avatar img {
-    width: 100%; height: 100%; border-radius: 50%; display: block;
-    border: 3px solid var(--fundo); object-fit: cover;
-  }
+  .perfil { position: relative; z-index: 1; text-align: center; }
   h1 { font-size: 26px; font-weight: 800; margin-top: 12px; letter-spacing: 0.2px; }
   h1 .ponto { color: var(--roxo2); margin: 0 4px; }
   .arroba { color: var(--suave); font-size: 14px; margin-top: 2px; }
@@ -168,6 +144,9 @@
   .ico.note { background: linear-gradient(135deg, #3d6bff, var(--roxo)); }
   .ico.supl { background: linear-gradient(135deg, #18b26b, #6ad14a); }
   .ico.yt { background: #ff0033; }
+  .ico.cel { background: linear-gradient(135deg, #00a3c4, #35d6c8); }
+  .ico.tv { background: linear-gradient(135deg, #c2188f, #ff5aa8); }
+  .ico.fone { background: linear-gradient(135deg, #7a1fff, #c56bff); }
 
   footer { position: relative; z-index: 1; text-align: center; margin-top: 32px; font-size: 12px; line-height: 1.6; color: rgba(184, 171, 216, 0.75); }
   footer strong { color: var(--suave); }
@@ -178,31 +157,73 @@
     .zap { font-size: 16.5px; }
     .selos span { font-size: 11.5px; }
   }
-  @media (min-width: 520px) {
-    .capa { height: 230px; border-radius: 0 0 28px 28px; }
-  }
   @media (prefers-reduced-motion: reduce) {
     .zap::after { animation: none; }
     * { transition: none !important; }
+  }
+
+  /* Topo igual ao banner do canal */
+  body { background: radial-gradient(700px 620px at 50% 90px, #3d0a86 0%, #1f0648 48%, var(--fundo) 100%) no-repeat var(--fundo); }
+  .topo { position: relative; height: 302px; margin: 0 -16px; }
+  .topo::before {
+    content: ""; position: absolute; left: 50%; top: -30px; width: 400px; height: 400px; margin-left: -200px;
+    background: radial-gradient(closest-side, rgba(176, 38, 255, 0.95), rgba(139, 20, 255, 0.45) 50%, transparent);
+  }
+  .topo .julio {
+    position: absolute; left: 50%; top: 12px; width: 200px; height: auto; transform: translateX(-50%);
+    -webkit-mask-image: linear-gradient(#000 74%, transparent 96%); mask-image: linear-gradient(#000 74%, transparent 96%);
+  }
+  .topo .titulo {
+    position: absolute; left: 50%; bottom: 0; width: min(306px, 86%); height: auto; transform: translateX(-50%);
+    filter: drop-shadow(0 8px 18px rgba(10, 0, 30, 0.6));
+  }
+  .perfil { margin-top: 12px; }
+  h1, .ofertas h2, .secao h3 { font-family: "Montserrat", "Segoe UI", system-ui, sans-serif; }
+  h1 { font-size: 23px; margin-top: 0; }
+  .bio { margin-top: 8px; }
+  .ofertas {
+    margin-top: 22px; padding: 0 16px 18px; overflow: hidden; border: 1.5px solid #a13bff;
+    background: radial-gradient(120% 55% at 50% 0%, rgba(150, 50, 255, 0.42), transparent 75%), #12042e;
+    box-shadow: 0 0 30px rgba(161, 59, 255, 0.38), 0 18px 44px rgba(10, 0, 30, 0.55);
+  }
+  .etiqueta {
+    display: flex; justify-content: center; margin: 0 -16px; padding: 10px 12px; border-radius: 0; color: #fff; font-size: 13px; letter-spacing: 1.4px;
+    background: linear-gradient(90deg, #6a11e0, #b026ff 50%, #6a11e0);
+  }
+  .ofertas h2 { font-size: 27px; font-weight: 900; line-height: 1.12; letter-spacing: -0.4px; margin-top: 18px; }
+  .ofertas h2 em { display: block; font-style: normal; background: linear-gradient(90deg, #e0b3ff, #b45cff); -webkit-background-clip: text; background-clip: text; padding-bottom: 3px; }
+  .ofertas p.promessa, .dica, .bio { text-wrap: balance; }
+  .selos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 16px; }
+  .selos span { display: block; white-space: normal; text-wrap: balance; padding: 10px 6px; border-radius: 14px; font-size: 12.5px; line-height: 1.3; font-weight: 600; color: #fff; background: rgba(161, 59, 255, 0.16); border: 1px solid rgba(190, 130, 255, 0.3); }
+  .selos span::before { content: none; }
+  .selos i { display: block; font-style: normal; font-size: 20px; margin-bottom: 3px; }
+  .zap { font-size: 17px; gap: 10px; padding: 14px 10px; }
+  .secao h3 { color: #d3b6ff; }
+  .video, .item { border-color: rgba(190, 130, 255, 0.28); background: rgba(139, 61, 255, 0.1); }
+  .item:hover { background: rgba(139, 61, 255, 0.2); }
+  .video .play { top: 74%; }  /* embaixo, para não cobrir o rosto */
+  @media (max-width: 350px) {
+    h1 { font-size: 21px; } .ofertas h2 { font-size: 22px; } .selos span { font-size: 11.5px; } .zap { font-size: 15.5px; }
   }
 </style>
 </head>
 <body>
 <div class="pagina">
-  <div class="capa" role="img" aria-label="Estúdio do Júlio"></div>
-  <div class="brilho"></div>
+  <div class="topo">
+    <img class="julio" src="/assets/julio-pensando.webp" alt="Júlio, do IlustraTop" width="671" height="900">
+    <img class="titulo" src="/assets/qual-comprar.webp" alt="Qual comprar? Vídeos novos toda semana!" width="912" height="398">
+  </div>
 
   <header class="perfil">
-    <span class="avatar"><img src="/assets/julio.jpg" alt="Júlio, do IlustraTop" width="104" height="104"></span>
     <h1>Júlio<span class="ponto">·</span>IlustraTop</h1>
     <p class="arroba">@ilustratop no YouTube</p>
-    <p class="bio">Comparo os produtos para você comprar certo, sem gastar à toa.</p>
+    <p class="bio">Eu pesquiso e comparo. Você escolhe sem medo de errar.</p>
   </header>
 
   <section class="ofertas" aria-labelledby="t-ofertas">
-    <span class="etiqueta">🔥 Grupo de ofertas</span>
-    <h2 id="t-ofertas">Ofertas dos produtos <em>das minhas listas</em></h2>
-    <p class="promessa">Eu aviso quando aparece uma oferta boa de verdade, sem enxurrada de promoção.</p>
+    <span class="etiqueta">Meu grupo de ofertas</span>
+    <h2 id="t-ofertas">Achei oferta boa? <em>Te mando no grupo</em></h2>
+    <p class="promessa">Produtos das minhas listas, escolhidos um por um, sem lotar o seu celular.</p>
 
     <a class="botao zap" href="/whatsapp/">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.6-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s1 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4.1 1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.8-1.2.2-.6.2-1.1.1-1.2l-.4-.3Z"/></svg>
@@ -212,18 +233,18 @@
 
     <a class="botao tg" href="/telegram/">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 3.6 2.9 10.8c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.6ZM9.6 15l-.4 3.4-1.4-4.6 10.6-6.7c.5-.3.9-.1.6.2L9.6 15Z"/></svg>
-      Prefiro o Telegram
+      Também tem no Telegram
     </a>
 
     <div class="selos">
-      <span>Grátis</span>
-      <span>Ofertas escolhidas a dedo</span>
-      <span>Saia quando quiser</span>
+      <span><i>💜</i>Não paga nada</span>
+      <span><i>🎯</i>Só oferta que vale</span>
+      <span><i>👋</i>Sai quando quiser</span>
     </div>
   </section>
 
   <section class="secao" aria-labelledby="t-recente">
-    <h3 id="t-recente">Vídeos mais recentes</h3>
+    <h3 id="t-recente">Últimos vídeos</h3>
     <a class="video" href="https://www.youtube.com/@ilustratop/videos">
       <div class="thumb">
         <img src="/assets/videos.jpg" alt="" width="640" height="360" loading="lazy">
@@ -244,9 +265,24 @@
         <span class="txt"><strong>Notebooks e PCs</strong><span>Listas e comparações, atualizadas todo ano</span></span>
         <span class="seta">›</span>
       </a>
+      <a class="item" href="https://www.youtube.com/playlist?list=PLInR-B8nI3Gw">
+        <span class="ico fone">🎧</span>
+        <span class="txt"><strong>Fones e Smartwatches</strong><span>Relógios inteligentes e headsets gamer</span></span>
+        <span class="seta">›</span>
+      </a>
       <a class="item" href="https://www.youtube.com/playlist?list=PLSEn0GrwGwnU">
         <span class="ico supl">💪</span>
         <span class="txt"><strong>Suplementos</strong><span>Creatina, whey, vitaminas e mais</span></span>
+        <span class="seta">›</span>
+      </a>
+      <a class="item" href="https://www.youtube.com/playlist?list=PLEJ0JkdSIyVs">
+        <span class="ico tv">📺</span>
+        <span class="txt"><strong>TVs, Som e Games</strong><span>Smart TVs, TV box e controles</span></span>
+        <span class="seta">›</span>
+      </a>
+      <a class="item" href="https://www.youtube.com/playlist?list=PLKcdndhtc_IA">
+        <span class="ico cel">📱</span>
+        <span class="txt"><strong>Celulares e Tablets</strong><span>Tela grande, para idosos, infantis e mais</span></span>
         <span class="seta">›</span>
       </a>
       <a class="item" href="https://www.youtube.com/@ilustratop?sub_confirmation=1">
